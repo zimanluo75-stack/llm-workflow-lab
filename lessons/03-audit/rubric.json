@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "id": "audit",
+  "title": "Fact-check a draft against conflicting source versions",
+  "sources": {
+    "V1": "sources/bulletin-v1.txt",
+    "V2": "sources/bulletin-v2.txt",
+    "M": "sources/margin-note.txt"
+  },
+  "fields": {
+    "task": "check_release_facts",
+    "scope": "versioned_packet"
+  },
+  "claims": {
+    "active_version": {
+      "value": "v2",
+      "support_any": [
+        [
+          [
+            "V2",
+            1,
+            1
+          ]
+        ]
+      ]
+    },
+    "session_minutes": {
+      "value": 20,
+      "support_any": [
+        [
+          [
+            "V2",
+            2,
+            2
+          ]
+        ],
+        [
+          [
+            "V2",
+            1,
+            2
+          ]
+        ]
+      ]
+    },
+    "draft_disagrees": {
+      "value": true,
+      "support_any": [
+        [
+          [
+            "V1",
+            2,
+            2
+          ],
+          [
+            "V2",
+            2,
+            2
+          ]
+        ]
+      ]
+    },
+    "effective_on": {
+      "value": "April 3",
+      "support_any": [
+        [
+          [
+            "V2",
+            3,
+            3
+          ]
+        ]
+      ]
+    }
+  },
+  "unknowns": {
+    "weekend_applicability": "not_in_authoritative_source"
+  }
+}

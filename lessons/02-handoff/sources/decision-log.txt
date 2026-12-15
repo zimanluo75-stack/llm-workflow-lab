@@ -1,0 +1,4 @@
+Decision memo for R04 (fictional).
+Keep R04 as the baseline; do not replace it with an unchecked variant.
+Run the rotated-label holdout next.
+No rotated-label holdout result has been recorded.

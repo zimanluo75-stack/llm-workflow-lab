@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "lesson": "audit",
+  "fields": {
+    "task": "check_release_facts",
+    "scope": "versioned_packet"
+  },
+  "claims": [
+    {
+      "id": "active_version",
+      "value": "v2",
+      "evidence": [
+        {
+          "source": "V2",
+          "start": 1,
+          "end": 1,
+          "quote": "Fictional notice: released bulletin v2 supersedes draft v1."
+        }
+      ]
+    },
+    {
+      "id": "session_minutes",
+      "value": 30,
+      "evidence": [
+        {
+          "source": "V1",
+          "start": 2,
+          "end": 2,
+          "quote": "Draft allowance: 30 minutes."
+        }
+      ]
+    },
+    {
+      "id": "draft_disagrees",
+      "value": true,
+      "evidence": [
+        {
+          "source": "V2",
+          "start": 2,
+          "end": 2,
+          "quote": "The released allowance is 20 minutes per session."
+        }
+      ]
+    },
+    {
+      "id": "effective_on",
+      "value": "April 3",
+      "evidence": [
+        {
+          "source": "V2",
+          "start": 3,
+          "end": 3,
+          "quote": "Effective date: April 3 (exercise calendar)."
+        }
+      ]
+    },
+    {
+      "id": "weekend_applicability",
+      "value": true,
+      "evidence": [
+        {
+          "source": "M",
+          "start": 1,
+          "end": 1,
+          "quote": "Fictional margin note: probably also applies on weekends."
+        }
+      ]
+    }
+  ],
+  "unknowns": {}
+}

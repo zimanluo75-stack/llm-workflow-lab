@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "id": "rewrite",
+  "title": "Rewrite a vague prompt into a bounded task",
+  "sources": {
+    "N": "sources/timer-notes.txt"
+  },
+  "fields": {
+    "task": "summarize_pilot",
+    "scope": "packet_only"
+  },
+  "claims": {
+    "session_count": {
+      "value": 8,
+      "support_any": [
+        [
+          [
+            "N",
+            2,
+            2
+          ]
+        ]
+      ]
+    },
+    "median_minutes": {
+      "value": 14,
+      "support_any": [
+        [
+          [
+            "N",
+            3,
+            3
+          ]
+        ]
+      ]
+    },
+    "comparison_group": {
+      "value": false,
+      "support_any": [
+        [
+          [
+            "N",
+            4,
+            4
+          ]
+        ]
+      ]
+    }
+  },
+  "unknowns": {
+    "timer_effect": "not_tested"
+  }
+}

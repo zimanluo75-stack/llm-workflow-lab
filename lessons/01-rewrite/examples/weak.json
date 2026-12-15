@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "lesson": "rewrite",
+  "fields": {
+    "task": "summarize_pilot",
+    "scope": "inferred"
+  },
+  "claims": [
+    {
+      "id": "session_count",
+      "value": 8,
+      "evidence": [
+        {
+          "source": "N",
+          "start": 5,
+          "end": 5,
+          "quote": "These summaries describe observations only."
+        }
+      ]
+    },
+    {
+      "id": "median_minutes",
+      "value": 14,
+      "evidence": [
+        {
+          "source": "N",
+          "start": 3,
+          "end": 3,
+          "quote": "The median recorded duration was 14 minutes."
+        }
+      ]
+    },
+    {
+      "id": "timer_effect",
+      "value": "saves_time",
+      "evidence": [
+        {
+          "source": "N",
+          "start": 3,
+          "end": 3,
+          "quote": "The median recorded duration was 14 minutes."
+        }
+      ]
+    }
+  ],
+  "unknowns": {}
+}

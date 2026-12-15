@@ -1,0 +1,5 @@
+Synthetic exercise: North Desk reading pilot.
+The log contains 8 timed sessions.
+The median recorded duration was 14 minutes.
+Every session used the timer; no no-timer comparison was recorded.
+These summaries describe observations only.

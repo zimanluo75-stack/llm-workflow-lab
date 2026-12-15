@@ -1,0 +1,4 @@
+Synthetic exercise: shelf label OCR on a toy dataset.
+Run R04 used dataset shelf-tiny-v2.
+R04 was checked against 12 locally prepared labels.
+R04 matched 9 of the 12 labels exactly.

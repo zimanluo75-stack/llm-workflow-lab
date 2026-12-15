@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "id": "handoff",
+  "title": "Hand off a checked run without losing provenance",
+  "sources": {
+    "R": "sources/run-log.txt",
+    "D": "sources/decision-log.txt"
+  },
+  "fields": {
+    "task": "continue_checked_run",
+    "scope": "R04_only"
+  },
+  "claims": {
+    "dataset_version": {
+      "value": "shelf-tiny-v2",
+      "support_any": [
+        [
+          [
+            "R",
+            2,
+            2
+          ]
+        ]
+      ]
+    },
+    "reference_count": {
+      "value": 12,
+      "support_any": [
+        [
+          [
+            "R",
+            3,
+            3
+          ]
+        ],
+        [
+          [
+            "R",
+            4,
+            4
+          ]
+        ]
+      ]
+    },
+    "exact_matches": {
+      "value": 9,
+      "support_any": [
+        [
+          [
+            "R",
+            4,
+            4
+          ]
+        ]
+      ]
+    },
+    "baseline_decision": {
+      "value": "keep_R04",
+      "support_any": [
+        [
+          [
+            "D",
+            2,
+            2
+          ]
+        ]
+      ]
+    },
+    "next_check": {
+      "value": "run_rotated_label_holdout",
+      "support_any": [
+        [
+          [
+            "D",
+            3,
+            3
+          ]
+        ]
+      ]
+    }
+  },
+  "unknowns": {
+    "holdout_outcome": "not_recorded"
+  }
+}

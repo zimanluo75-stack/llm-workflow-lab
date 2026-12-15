@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "lesson": "handoff",
+  "fields": {
+    "task": "continue_checked_run",
+    "scope": "latest_any_run"
+  },
+  "claims": [
+    {
+      "id": "reference_count",
+      "value": 9,
+      "evidence": [
+        {
+          "source": "R",
+          "start": 3,
+          "end": 3,
+          "quote": "R04 was checked against 12 locally prepared labels."
+        }
+      ]
+    },
+    {
+      "id": "exact_matches",
+      "value": 9,
+      "evidence": [
+        {
+          "source": "R",
+          "start": 4,
+          "end": 4,
+          "quote": "R04 matched 9 of the 12 labels exactly."
+        }
+      ]
+    },
+    {
+      "id": "baseline_decision",
+      "value": "promote_R05",
+      "evidence": [
+        {
+          "source": "D",
+          "start": 2,
+          "end": 2,
+          "quote": "Keep R04 as the baseline; do not replace it with an unchecked variant."
+        }
+      ]
+    },
+    {
+      "id": "next_check",
+      "value": "run_rotated_label_holdout",
+      "evidence": [
+        {
+          "source": "D",
+          "start": 3,
+          "end": 3,
+          "quote": "Run the rotated-label holdout next."
+        }
+      ]
+    }
+  ],
+  "unknowns": {
+    "holdout_outcome": "failed"
+  }
+}

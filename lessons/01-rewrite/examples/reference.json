@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "lesson": "rewrite",
+  "fields": {
+    "task": "summarize_pilot",
+    "scope": "packet_only"
+  },
+  "claims": [
+    {
+      "id": "session_count",
+      "value": 8,
+      "evidence": [
+        {
+          "source": "N",
+          "start": 2,
+          "end": 2,
+          "quote": "The log contains 8 timed sessions."
+        }
+      ]
+    },
+    {
+      "id": "median_minutes",
+      "value": 14,
+      "evidence": [
+        {
+          "source": "N",
+          "start": 3,
+          "end": 3,
+          "quote": "The median recorded duration was 14 minutes."
+        }
+      ]
+    },
+    {
+      "id": "comparison_group",
+      "value": false,
+      "evidence": [
+        {
+          "source": "N",
+          "start": 4,
+          "end": 4,
+          "quote": "Every session used the timer; no no-timer comparison was recorded."
+        }
+      ]
+    }
+  ],
+  "unknowns": {
+    "timer_effect": "not_tested"
+  }
+}
